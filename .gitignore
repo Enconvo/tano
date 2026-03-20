@@ -1,0 +1,35 @@
+# Node.js source (download separately via setup script)
+node/
+deps/
+
+# Build
+build*/
+DerivedData/
+
+# Binary
+*.a *.o *.dylib *.so *.node
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+**/xcuserdata/
+
+# Dependencies
+node_modules/
+*.log
+
+# Not needed
+edgejs/
+test/
+tests/
+wasmer-examples/
+v8-custom-builds/
+lib/
+
+# iOS demo specific
+examples/ios-demo/js/lib/pyodide*.js
+examples/ios-demo/js/extensions/chat_with_ai/
+examples/ios-demo/js/extensions/llm/
+examples/ios-demo/Frameworks/
